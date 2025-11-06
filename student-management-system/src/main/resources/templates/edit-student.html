@@ -1,0 +1,9 @@
+<form action="/admin/save" method="post" th:object="${student}">
+    <input type="hidden" th:field="*{id}">
+    Name: <input th:field="*{name}"><br>
+    Dept: <input th:field="*{department}"><br>
+    Email: <input th:field="*{email}"><br>
+    Student ID: <input th:field="*{studentId}"><br>
+    Password: <input type="password" th:field="*{password}"><br>
+    <button type="submit">Save</button>
+</form>
